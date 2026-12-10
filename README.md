@@ -39,3 +39,12 @@ Vikash Kumar Pathak
 
 ## Project Name
 Plant Disease Detection System
+## Trained Model Download
+
+The trained model file is available on Google Drive.
+
+**Model Name:** plant_disease_model.h5
+
+**Download Model:** [Click Here](https://drive.google.com/file/d/1-uqB1g2P3bBMVekn4BWD9jfcnbevPlte/view?usp=drive_link)
+
+Download the model and place it in the project folder before running the application.
